@@ -1,0 +1,4 @@
+[tools]
+protobuf = "latest"
+protoc = "latest"
+rust = "latest"

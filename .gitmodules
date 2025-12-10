@@ -1,0 +1,8 @@
+[submodule "subprojects/mohair-protocol"]
+	path = subprojects/mohair-protocol
+	url = git@github.com:drin/mohair-protocol.git
+	branch = feat-coop-decomp
+[submodule "subprojects/substrait-protocol"]
+	path = subprojects/substrait-protocol
+	url = git@github.com:drin/substrait.git
+	branch = feat-flow-decoop
